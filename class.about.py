@@ -1,7 +1,7 @@
 """CLASS
 (1) What is class
 (2) ordinary vs static properties
-(3) special methods
+(3) special/magic methods
 """
 
 print("====== What is class ========")
@@ -48,3 +48,46 @@ print("new_message:", new_message)
 
 # static method
 Person.explain()
+
+
+print("====== (3) special/magic methods ========")
+# Python most common special methods are below
+# __init__ , __new__ , __str__, __call__ , __getitem__, __eq__, __len__
+
+
+class Car:
+    # state
+    description = "This class makes cars"
+
+    # constructor
+    def __new__(cls, *args):
+        print("__new__")
+        return super().__new__(cls)
+
+    def __init__(self, name, year):
+        self.name = name
+        self.year = year
+
+    # method
+    def start_engine(self):
+        print(f"the {self.name} started engine")
+
+    def stop_engine(self):
+        print(f"the {self.name} stop engine")
+
+    def __str__(self):
+        return f"the car name: {self.name} was produced in {self.year} year"
+
+    def __call__(self):
+        print("object called as function")
+        return True
+
+
+my_car = Car("ferari", 2025)
+my_car.start_engine()
+my_car.stop_engine()
+
+your_car = Car("TOYOTA", 2026)
+print(your_car)
+response = your_car()  # look like function
+print("response:", response)
