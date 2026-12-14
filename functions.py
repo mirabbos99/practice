@@ -46,3 +46,15 @@ print("result3", result3)
 
 result4 = give_greet(name="BOS")
 print("result4", result4)
+
+print("===== SCOOPE =====")
+
+b = 100
+
+
+def calculate(a, b):
+    c = a * b
+    print(f"the value c: {c}")
+
+
+calculate(5, 50)
