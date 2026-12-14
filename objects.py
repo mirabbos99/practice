@@ -38,11 +38,8 @@ try:
     a = car_dict.speed
     result = car_dict["year"]
     print("result", result)
-except KeyError as err:
-    print("No origin state property found:", err)
-except AttributeError as err:
-    print("No speed found:", err)
-
+except (KeyError, AttributeError) as err:
+    print("Error:", err)
 else:
     print("Executed succesfully without errors")
 finally:
