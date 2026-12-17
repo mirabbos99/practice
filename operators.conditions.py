@@ -76,6 +76,7 @@ if not is_student:
 elif is_admin:
     print("There is not your place,please, go to office")
 elif is_guest or is_parent:
+    # elif is_guest or is_parent: false qaytaradi
     print("You gotta go to waiting room")
 else:
     print("Other cases")
