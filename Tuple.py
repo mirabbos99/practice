@@ -22,8 +22,35 @@ print("before fruits:", fruits)
 fruits[2] = "melon"
 print("after fruits:", fruits)
 
-# tuple
+# tuple - we can't mutate tuple
 animals = ("dog", "cat", "fish", "lion")
 tuple_obj = ("MIT", 100, True, None)
 print(animals[0])
-animals[0] = "bird"
+# animals[0] = "bird"
+# try avoid this
+people = "Andrew", "John"
+animals = "dog"
+print(" (2) Unpacking arguments ")
+groups = ["MIT", "FLEXY", "DEVEX", "MG"]
+(
+    x,
+    y,
+    *z,
+) = groups
+print(f" the x: {x} and y: {y}")
+print("z:", z)  # list
+
+
+# *args > tuple
+def calculate(*args):
+    total = 1
+    for x in args:
+        total *= x
+    print(f"the total value: {total}")
+    return total
+
+
+print("-----")
+# call
+calculate(1, 7, 2, 3)
+calculate(0, 2, 300)
