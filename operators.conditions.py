@@ -36,3 +36,46 @@ print(id(c), id(d))
 
 print("c is d", c is d)
 print("c is e", c is e)
+
+
+print("==== (2) Conditions ======")
+
+x = 5
+
+if x > 50:
+    print("Case A")
+elif x > 10:
+    print("Case B")
+else:
+    print("Case C")
+
+
+# Ternary
+print("----- (3) Logical Operators ------")
+
+
+# age = 18
+# person = None
+# if age > 16:
+#     person = "adult"
+# else:
+#     person = "child"
+# print("person:", person)
+
+age = 20
+person = "adult" if age > 18 else "minor"
+print("person:", person)
+
+is_student = True
+is_admin = False
+is_guest = True
+is_parent = False
+print("----")
+if not is_student:
+    print("Welcome to our academy, do you wanna be student?")
+elif is_admin:
+    print("There is not your place,please, go to office")
+elif is_guest or is_parent:
+    print("You gotta go to waiting room")
+else:
+    print("Other cases")
