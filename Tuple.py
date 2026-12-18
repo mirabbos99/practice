@@ -54,3 +54,10 @@ print("-----")
 # call
 calculate(1, 7, 2, 3)
 calculate(0, 2, 300)
+
+
+def introduce(**kwargs):
+    pass
+
+
+introduce(name="Justin", age=25)
