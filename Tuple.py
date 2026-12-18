@@ -56,8 +56,13 @@ calculate(1, 7, 2, 3)
 calculate(0, 2, 300)
 
 
+# **kwargs > dictionary
 def introduce(**kwargs):
+    print(f"the type (**kwargs) value: {type(kwargs)}")
+    print(f"Hi i am {kwargs["name"]} and i am {kwargs["age"]} years old")
     pass
 
 
+# call
 introduce(name="Justin", age=25)
+introduce(name="Shown", age=30, single=True)
