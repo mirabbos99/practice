@@ -2,7 +2,7 @@
 (1) Working with lists
 (2) Lists methods
 (3) Lambda functions
-(4) enumarate, map ,filter
+(4) enumarete, map ,filter
 """
 
 print(". (1) Working with lists  ")
@@ -102,3 +102,38 @@ print("people(1)", people1)
 # sort by age via lambda
 people1.sort(key=lambda person: person[1])
 print("person2", people1)
+
+print("  (4) enumerate, map ,filter  ")
+# enumerate for index & value
+
+animals = ["dog", "cat", "fish"]
+for element in enumerate(animals):
+    print("element", element)
+
+for index, value in enumerate(animals):
+    print(f"the index {index} and value:{value}")
+
+# similiar in dictionaries
+car_obj = dict(brand="Ferrari", year=2025)
+result = car_obj.items()
+for key, value in result:
+    print(f"the key: {key} and value: {value}")
+
+print("---- map ----")
+
+cars = [("Ferrair", 78), ("Toyota", 87), ("Audi", 116), ("BMW", 109), ("Pagani", 34)]
+
+new_cars = []
+for car in cars:
+    new_cars.append(car[0])
+    print("new_car", new_cars)
+result_map = map(lambda car: car[0], cars)
+print(f"resul1: {result_map}, type: {type(result_map)}")
+new_cars = list(result_map)
+print("new_cars1:", new_cars)
+
+print("=== filter ====")
+# filter
+result_filter = filter(lambda car: car[1] > 80, cars)
+print(f"resul1: {result_filter}, type: {type(result_filter)}")
+print(list(result_filter))
