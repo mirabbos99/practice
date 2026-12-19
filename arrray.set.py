@@ -20,3 +20,27 @@ del numbers[0:2]
 print("numbers(4)", numbers)
 
 print("==== set ====")
+# set of unique collectionn without keeping order!
+
+new_numbers = array("i", [1, 4, 5, 7, 4, 5, 7, 8, 41])
+numbs_set = set(new_numbers)
+
+print(f"numbs_set(1): {numbs_set}")
+numbs_set.add(200)
+print(f"numbs_set(2): {numbs_set}")
+numbs_set.add(100)
+print(f"numbs_set(3): {numbs_set}")
+
+print("==== (3) Specific operator with set ======")
+# | & - ^
+a = {10, 20, 50}
+b = {20, 40}
+result1 = a | b  # union
+result2 = a & b  # intersection
+result3 = a - b  # difference
+result4 = a ^ b  # symmetric difference
+
+print("result1", result1)
+print("result2", result2)
+print("result3", result3)
+print("result4", result4)
